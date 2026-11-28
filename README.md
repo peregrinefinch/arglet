@@ -6,9 +6,13 @@
 
 A little argument parser for Pooka. Give each option a name, and let the words find their seats.
 
+## Installation
+
 ```sh
 pooka add arglet
 ```
+
+## Usage
 
 ```pooka
 module main
