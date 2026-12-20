@@ -1,5 +1,5 @@
 name = "arglet"
-version = "1.0.0"
+version = "1.1.0"
 description = "A little command-line argument parser for Pooka"
 authors = ["Peregrine Finch"]
 licences = ["Apache-2.0"]
